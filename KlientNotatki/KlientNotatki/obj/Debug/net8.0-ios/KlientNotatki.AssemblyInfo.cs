@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KlientNotatki")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+673cdd6159facdeb520e94d3568bcbc22ab5550c")]
 [assembly: System.Reflection.AssemblyProductAttribute("KlientNotatki")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KlientNotatki")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

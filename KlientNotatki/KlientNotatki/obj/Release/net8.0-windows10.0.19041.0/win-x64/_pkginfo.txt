@@ -1,0 +1,1 @@
+E:\szkola\Notatnik\KlientNotatki\KlientNotatki\bin\Release\net8.0-windows10.0.19041.0\win-x64\AppPackages\KlientNotatki_1.0.0.0_Test\KlientNotatki_1.0.0.0_x64.msix

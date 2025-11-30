@@ -1,0 +1,15 @@
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\bin\Release\net8.0\Serwer_Notatnik.exe
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\bin\Release\net8.0\Serwer_Notatnik.deps.json
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\bin\Release\net8.0\Serwer_Notatnik.runtimeconfig.json
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\bin\Release\net8.0\Serwer_Notatnik.dll
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\bin\Release\net8.0\Serwer_Notatnik.pdb
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\Serwer_Notatnik.GeneratedMSBuildEditorConfig.editorconfig
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\Serwer_Notatnik.AssemblyInfoInputs.cache
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\Serwer_Notatnik.AssemblyInfo.cs
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\Serwer_Notatnik.csproj.CoreCompileInputs.cache
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\Serwer_Notatnik.sourcelink.json
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\Serwer_Notatnik.dll
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\refint\Serwer_Notatnik.dll
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\Serwer_Notatnik.pdb
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\Serwer_Notatnik.genruntimeconfig.cache
+E:\szkola\Notatnik\Serwer_Notatnik\Serwer_Notatnik\obj\Release\net8.0\ref\Serwer_Notatnik.dll
