@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:KlientNotatki.ViewModels"
+             x:Class="KlientNotatki.NoteEditPage"
+             Title="Edit Note">
+    
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            
+            <Label Text="Title" FontSize="16" FontAttributes="Bold"/>
+            <Entry Text="{Binding Title}" Placeholder="Enter note title"/>
+            
+            <Label Text="Content" FontSize="16" FontAttributes="Bold"/>
+            <Editor Text="{Binding Text}" 
+                    Placeholder="Enter note content"
+                    HeightRequest="200"
+                    AutoSize="TextChanges"/>
+            
+            <Label Text="Encryption Password (optional)" FontSize="16" FontAttributes="Bold"/>
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="5">
+                <Entry Text="{Binding EncryptionPassword}" 
+                       Placeholder="Enter password to encrypt/decrypt note"
+                       IsPassword="True"
+                       Grid.Column="0"/>
+                <Button Text="Decrypt" 
+                        Command="{Binding DecryptCommand}"
+                        IsVisible="{Binding IsEncrypted}"
+                        BackgroundColor="LightBlue"
+                        TextColor="Black"
+                        Grid.Column="1"
+                        Padding="15,0"/>
+            </Grid>
+            <Label Text="Password is remembered for this note. Leave empty for unencrypted note." 
+                   FontSize="12" 
+                   TextColor="Gray"/>
+            
+            <Label Text="Tags" FontSize="16" FontAttributes="Bold"/>
+            <FlexLayout BindableLayout.ItemsSource="{Binding AvailableTags}"
+                        Wrap="Wrap"
+                        Direction="Row"
+                        JustifyContent="Start"
+                        AlignItems="Start">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate>
+                        <Button Text="{Binding Name}"
+                                Clicked="OnTagClicked"
+                                BackgroundColor="{Binding BackgroundColor}"
+                                TextColor="Black"
+                                Margin="5"
+                                Padding="15,8"
+                                CornerRadius="15"
+                                FontSize="12"/>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </FlexLayout>
+            
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,20,0,0">
+                <Button Text="Cancel" 
+                        Command="{Binding CancelCommand}"
+                        Grid.Column="0"
+                        BackgroundColor="LightGray"
+                        TextColor="Black"/>
+                <Button Text="Save" 
+                        Command="{Binding SaveCommand}"
+                        Grid.Column="1"
+                        BackgroundColor="LightGreen"
+                        TextColor="Black"/>
+            </Grid>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+

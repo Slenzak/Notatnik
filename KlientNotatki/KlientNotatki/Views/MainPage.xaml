@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm ="clr-namespace:KlientNotatki.ViewModels"
+             x:Class="KlientNotatki.MainPage">
+    <ContentPage.BindingContext>
+        <vm:MainViewModel />
+    </ContentPage.BindingContext>
+
+
+    <VerticalStackLayout Padding="20">
+
+
+        <Label Text="Server IP:" FontSize="14" FontAttributes="Bold" IsVisible="{Binding IsLoggedOut}"/>
+        <Entry Placeholder="Server IP (e.g., 192.168.1.100)" Text="{Binding ServerIP}" IsVisible="{Binding IsLoggedOut}"/>
+        <Label Text="Server Port:" FontSize="14" FontAttributes="Bold" IsVisible="{Binding IsLoggedOut}"/>
+        <Entry Placeholder="Server Port (e.g., 12345)" Text="{Binding ServerPort}" Keyboard="Numeric" IsVisible="{Binding IsLoggedOut}"/>
+        <Entry Placeholder="Username" Text="{Binding UserName}"/>
+        <Entry Placeholder="Password" Text="{Binding Password}" IsPassword="True"/>
+        <Button Text="Login" Command="{Binding ConnectCommand}" IsVisible="{Binding IsLoggedOut}"/>
+        <StackLayout IsVisible="{Binding IsLoggedIn}">
+            <Button Text="Load Notes" Command="{Binding LoadNotesCommand}"/>
+            <Button Text="Add Note" Command="{Binding AddNoteCommand}"/>
+            <Button Text="Generate Documentation" Command="{Binding GenerateDocumentationCommand}" BackgroundColor="Purple" TextColor="White" Margin="0,10,0,0"/>
+            
+            <Label Text="Filter by Tag (you can select multiple):" FontSize="14" FontAttributes="Bold" Margin="0,10,0,5" IsVisible="{Binding HasNotes}"/>
+            <ScrollView Orientation="Horizontal" HeightRequest="40" IsVisible="{Binding HasNotes}">
+                <StackLayout Orientation="Horizontal" Spacing="5" BindableLayout.ItemsSource="{Binding AvailableTags}">
+                    <Button Text="Clear All" 
+                            Clicked="OnClearFilterClicked"
+                            BackgroundColor="LightBlue"
+                            TextColor="Black"
+                            FontSize="12"
+                            Padding="15,5"
+                            CornerRadius="15"/>
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate>
+                            <Button Text="{Binding .}"
+                                    Clicked="OnFilterTagClicked"
+                                    BackgroundColor="LightGray"
+                                    TextColor="Black"
+                                    FontSize="12"
+                                    Padding="15,5"
+                                    CornerRadius="15"
+                                    Margin="5,0,0,0"/>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </StackLayout>
+            </ScrollView>
+            
+            <CollectionView ItemsSource="{Binding FilteredNotes}" 
+                            HeightRequest="{Binding CollectionViewHeight}"
+                            IsVisible="{Binding HasNotes}"
+                            VerticalScrollBarVisibility="Always">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Margin="5" Padding="10" BorderColor="Gray">
+                            <VerticalStackLayout Spacing="5">
+                                <Grid ColumnDefinitions="*,Auto">
+                                    <Label Text="{Binding filename}" FontAttributes="Bold" FontSize="14" Grid.Column="0"/>
+                                    <Label Text="🔒" IsVisible="{Binding encrypted}" FontSize="14" Grid.Column="1" Margin="5,0,0,0"/>
+                                </Grid>
+                                <Label Text="{Binding created}" FontSize="10" TextColor="Gray"/>
+                                <Grid ColumnDefinitions="*,*,*" ColumnSpacing="5">
+                                    <Button Text="View" 
+                                            Clicked="OnViewNoteClicked"
+                                            Grid.Column="0"
+                                            BackgroundColor="LightBlue"
+                                            TextColor="Black"
+                                            FontSize="12"/>
+                                    <Button Text="Update" 
+                                            Clicked="OnUpdateNoteClicked"
+                                            Grid.Column="1"
+                                            BackgroundColor="LightGreen"
+                                            TextColor="Black"
+                                            FontSize="12"/>
+                                    <Button Text="Delete" 
+                                            Clicked="OnDeleteNoteClicked"
+                                            Grid.Column="2"
+                                            BackgroundColor="LightCoral"
+                                            TextColor="Black"
+                                            FontSize="12"/>
+                                </Grid>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+            <Button Text="Logout" Command="{Binding DisconnectCommand}"/>
+        </StackLayout>
+
+    </VerticalStackLayout>
+
+</ContentPage>

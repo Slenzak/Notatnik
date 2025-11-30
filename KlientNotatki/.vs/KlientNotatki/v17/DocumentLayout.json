@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\szkola\\Notatnik\\KlientNotatki\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\services\\documentationgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\services\\documentationgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\models\\notemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\models\\notemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\views\\noteeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\views\\noteeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\views\\noteeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\views\\noteeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\services\\passwordstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\services\\passwordstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\services\\networkclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\services\\networkclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\services\\encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\services\\encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|e:\\szkola\\notatnik\\klientnotatki\\klientnotatki\\viewmodels\\noteeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18F057CB-0D2B-4BA2-AE23-9D34303B5972}|KlientNotatki\\KlientNotatki.csproj|solutionrelative:klientnotatki\\viewmodels\\noteeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DocumentationGenerator.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Services\\DocumentationGenerator.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\Services\\DocumentationGenerator.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Services\\DocumentationGenerator.cs",
+              "RelativeToolTip": "KlientNotatki\\Services\\DocumentationGenerator.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAmwHUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:46:42.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NoteEditViewModel.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\ViewModels\\NoteEditViewModel.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\ViewModels\\NoteEditViewModel.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\ViewModels\\NoteEditViewModel.cs",
+              "RelativeToolTip": "KlientNotatki\\ViewModels\\NoteEditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:30:41.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Encryption.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Services\\Encryption.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\Services\\Encryption.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Services\\Encryption.cs",
+              "RelativeToolTip": "KlientNotatki\\Services\\Encryption.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:30:03.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NoteEditPage.xaml",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Views\\NoteEditPage.xaml",
+              "RelativeDocumentMoniker": "KlientNotatki\\Views\\NoteEditPage.xaml",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Views\\NoteEditPage.xaml",
+              "RelativeToolTip": "KlientNotatki\\Views\\NoteEditPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T15:19:26.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "KlientNotatki\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAvwMYBAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T11:06:44.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NetworkClient.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Services\\NetworkClient.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\Services\\NetworkClient.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Services\\NetworkClient.cs",
+              "RelativeToolTip": "KlientNotatki\\Services\\NetworkClient.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAuwCgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T11:03:55.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NoteModel.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Models\\NoteModel.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\Models\\NoteModel.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Models\\NoteModel.cs",
+              "RelativeToolTip": "KlientNotatki\\Models\\NoteModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T11:01:02.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NoteEditPage.xaml.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Views\\NoteEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\Views\\NoteEditPage.xaml.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Views\\NoteEditPage.xaml.cs",
+              "RelativeToolTip": "KlientNotatki\\Views\\NoteEditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:08:57.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "KlientNotatki\\Views\\MainPage.xaml",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Views\\MainPage.xaml",
+              "RelativeToolTip": "KlientNotatki\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T10:58:17.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PasswordStorage.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Services\\PasswordStorage.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\Services\\PasswordStorage.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Services\\PasswordStorage.cs",
+              "RelativeToolTip": "KlientNotatki\\Services\\PasswordStorage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:08:46.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "KlientNotatki\\Views\\MainPage.xaml.cs",
+              "ToolTip": "E:\\szkola\\Notatnik\\KlientNotatki\\KlientNotatki\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "KlientNotatki\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAYwFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:58:24.659Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
